@@ -1,32 +1,15 @@
 {
-  "name": "phronesis-world",
+  "name": "alice",
   "version": "0.1.0",
-  "description": "Phronesis app: health tools powered by displacement",
+  "description": "A grammatical reasoning engine: deterministic, traceable, testable rather than evaluated.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/icm.ts",
   "scripts": {
-    "dev": "next dev",
-    "prebuild": "bash scripts/gen-sitemap.sh",
-    "build": "next build",
-    "postbuild": "node scripts/gen-search-index.mjs",
-    "start": "next start",
-    "lint": "next lint",
-    "worker:deploy": "wrangler deploy"
-  },
-  "dependencies": {
-    "@tsndr/cloudflare-worker-jwt": "^3.2.1",
-    "itty-router": "^5.0.24",
-    "next": "^16.2.10",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "stripe": "^15.0.0"
+    "test": "npx tsx test/icm.test.ts"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20260702.1",
-    "@types/node": "25.9.3",
-    "@types/react": "19.2.17",
-    "autoprefixer": "^10.4.14",
-    "postcss": "^8.4.24",
-    "tailwindcss": "^3.3.0",
-    "typescript": "6.0.3",
-    "wrangler": "^3.114.17"
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
   }
 }
